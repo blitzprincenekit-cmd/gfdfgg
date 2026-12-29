@@ -1,0 +1,33 @@
+{
+  "display": {
+    "icon": {
+      "id": "runestaves:blank_reed"
+    },
+    "title": {
+      "translate": "advancements.runestaves.reed"
+    },
+    "description": {
+      "translate": "advancements.runestaves.reed.desc"
+    },
+    "frame": "task",
+    "hidden": false
+  },
+  "criteria": {
+    "reed": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "runestaves:blank_reed"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "reed"
+    ]
+  ],
+  "parent": "runestaves:root"
+}

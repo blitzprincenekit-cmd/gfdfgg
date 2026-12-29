@@ -1,0 +1,41 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:amethyst_shard"
+    },
+    "title": {
+      "translate": "advancements.runestaves.root"
+    },
+    "description": {
+      "translate": "advancements.runestaves.root.desc"
+    },
+    "frame": "task",
+    "hidden": false,
+    "background": "minecraft:gui/advancements/backgrounds/stone",
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "shard": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:amethyst_shard"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "shard"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "runestaves:resonator",
+      "runestaves:blank_reed",
+      "runestaves:resonance_stand"
+    ]
+  }
+}

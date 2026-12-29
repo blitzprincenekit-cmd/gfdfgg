@@ -1,0 +1,26 @@
+{
+  "display": {
+    "icon": {
+      "id": "runestaves:reed_frost"
+    },
+    "title": {
+      "translate": "advancements.runestaves.tone_frost"
+    },
+    "description": {
+      "translate": "advancements.runestaves.tone_frost.desc"
+    },
+    "frame": "goal",
+    "hidden": false
+  },
+  "criteria": {
+    "heard": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "heard"
+    ]
+  ],
+  "parent": "runestaves:reed"
+}

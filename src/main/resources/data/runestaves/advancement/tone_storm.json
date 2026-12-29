@@ -1,0 +1,26 @@
+{
+  "display": {
+    "icon": {
+      "id": "runestaves:reed_storm"
+    },
+    "title": {
+      "translate": "advancements.runestaves.tone_storm"
+    },
+    "description": {
+      "translate": "advancements.runestaves.tone_storm.desc"
+    },
+    "frame": "goal",
+    "hidden": false
+  },
+  "criteria": {
+    "heard": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "heard"
+    ]
+  ],
+  "parent": "runestaves:reed"
+}

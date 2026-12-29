@@ -1,0 +1,26 @@
+{
+  "display": {
+    "icon": {
+      "id": "runestaves:resonator"
+    },
+    "title": {
+      "translate": "advancements.runestaves.pure"
+    },
+    "description": {
+      "translate": "advancements.runestaves.pure.desc"
+    },
+    "frame": "task",
+    "hidden": false
+  },
+  "criteria": {
+    "pure": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "pure"
+    ]
+  ],
+  "parent": "runestaves:reed"
+}

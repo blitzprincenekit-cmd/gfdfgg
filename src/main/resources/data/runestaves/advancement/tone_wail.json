@@ -1,0 +1,26 @@
+{
+  "display": {
+    "icon": {
+      "id": "runestaves:reed_wail"
+    },
+    "title": {
+      "translate": "advancements.runestaves.tone_wail"
+    },
+    "description": {
+      "translate": "advancements.runestaves.tone_wail.desc"
+    },
+    "frame": "goal",
+    "hidden": false
+  },
+  "criteria": {
+    "heard": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "heard"
+    ]
+  ],
+  "parent": "runestaves:reed"
+}
